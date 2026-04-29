@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memrise · Coach-Led Speaking Loop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=coach-led-loop-1" />
+</head>
+<body>
+  <main class="stage">
+    <div class="phone-wrap">
+      <div class="device-shadow"></div>
+      <section class="phone-shell" aria-label="Coach-Led Speaking Loop prototype">
+        <div class="phone-notch"></div>
+        <div class="screen">
+          <header class="statusbar"><span>9:41</span><div class="status-icons"><span>◔</span><span>◉</span><span>▰</span></div></header>
+          <header class="topbar">
+            <button class="icon-button" aria-label="Back">←</button>
+            <div class="topbar-copy"><p>French • Safer speaking</p><strong>Coach-led loop</strong></div>
+            <button class="icon-button" aria-label="More">⋯</button>
+          </header>
+
+          <section class="hero-card">
+            <div class="hero-copy">
+              <p class="eyebrow">Recommended UI</p>
+              <h1>No pressure. We’ll coach you through it.</h1>
+              <p class="subcopy">This is the best version for reducing speaking anxiety without turning the experience fluffy or vague.</p>
+            </div>
+            <div class="readiness-ring"><div><strong>2</strong><span>tries max</span></div></div>
+          </section>
+
+          <section class="summary-card">
+            <div class="summary-header">
+              <div><p class="eyebrow soft">Why this works</p><h2>It changes the emotional shape of the task.</h2></div>
+              <span class="badge warn">Coaching, not testing</span>
+            </div>
+            <div class="score-list">
+              <div class="score-row"><div class="score-labels"><span>Fear of being judged</span><strong>High</strong></div><div class="meter yellow"><i style="width:84%"></i></div></div>
+              <div class="score-row"><div class="score-labels"><span>Helpfulness of stepwise retry</span><strong>High</strong></div><div class="meter"><i style="width:89%"></i></div></div>
+            </div>
+          </section>
+
+          <section class="practice-card">
+            <div class="section-head stacked">
+              <div><p class="eyebrow soft">Coach-led loop</p><h3>Listen → attempt → improve → try once more</h3></div>
+              <p class="helper helper-left">The retry is framed as progress, not failure.</p>
+            </div>
+
+            <article class="coach-card">
+              <div class="coach-head"><span class="pill active">Step 1</span><span class="tiny-meta">Prepare</span></div>
+              <strong>“Je voudrais une table pour deux.”</strong>
+              <p id="prepareCopy">Let’s practice this out loud — no pressure. You can listen slowly first if you want.</p>
+              <div class="button-row">
+                <button class="mini-btn dark" id="slowBtn">▶ Play slowly</button>
+                <button class="mini-btn">Chunk the phrase</button>
+              </div>
+            </article>
+
+            <article class="coach-card response-card">
+              <div class="coach-head"><span class="pill speak">Step 2</span><span class="tiny-meta">First try</span></div>
+              <strong id="loopTitle">Say it once in your own voice.</strong>
+              <p id="loopCopy">After the first attempt, the system highlights one thing that worked and one thing to tweak.</p>
+              <div class="button-row">
+                <button id="attemptBtn" class="mini-btn record">● First attempt</button>
+                <button class="mini-btn">Skip for now</button>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-copy">
+                <p class="eyebrow soft">Step 3</p>
+                <h4 id="nextHeader">Guided improvement</h4>
+                <p id="nextBody">Show one clear tweak, then invite a second try with warmer language like “Try a smoother version.”</p>
+              </div>
+              <button id="showCoachBtn" class="peek-btn" aria-expanded="false">Show coach copy</button>
+              <div id="coachPanel" class="peek-panel hidden">
+                <p><strong>What worked:</strong> your meaning was clear. <strong>Try this tweak:</strong> smooth out <em>pour deux</em> so it feels like one unit.</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="focus-card">
+            <div class="section-head">
+              <div><p class="eyebrow soft">Key tradeoff</p><h3>Better learning, more flow friction</h3></div>
+              <p class="helper">Worth it if behavior changes.</p>
+            </div>
+            <div class="word-list">
+              <article class="word-item"><div><strong>Strength</strong><p>Best expression of the hypothesis: coached, specific, retry-friendly speaking.</p></div><span class="tag">Best test</span></article>
+              <article class="word-item"><div><strong>Risk</strong><p>If overused, the loop could slow lessons down and feel heavier than current Memrise norms.</p></div><span class="tag danger">More friction</span></article>
+            </div>
+          </section>
+
+          <section class="actions-card">
+            <button class="cta secondary">Fast fallback: Softer Retry Layer</button>
+            <button class="cta primary">Recommended: Coach-Led Speaking Loop</button>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <section class="caption-panel">
+      <p class="caption-kicker">Prototype rationale</p>
+      <p class="caption-text">This concept makes the speaking experience feel like supportive coaching instead of a harsh checkpoint, while still giving concrete guidance.</p>
+    </section>
+  </main>
+  <script src="app.js?v=coach-led-loop-1"></script>
+</body>
+</html>
